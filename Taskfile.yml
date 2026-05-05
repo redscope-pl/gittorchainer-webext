@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+
+version: '3'
+
+vars:
+  GREETING: Hello, world!
+
+tasks:
+  build:
+    cmds:
+      - npm i
+      #- npm audit fix --omit optional --omit dev
+      - npm test
+      - npm run linter
+      #- npm run build-tsc
+      - npm run build 
+      - npm run build-webext
+  default:
+    desc: Print a greeting message
+    cmds:
+      - echo "{{.GREETING}}"
+    silent: true

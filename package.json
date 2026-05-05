@@ -1,0 +1,58 @@
+{
+  "name": "rauson-firefox-ext",
+  "version": "0.1.0.0",
+  "description": "RAUSON extension",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "jest",
+    "linter": "biome",
+    "prepare": "husky",
+    "build-tsc": "tsc src/*.ts",
+    "build-webext": "web-ext build --overwrite-dest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "x"
+  },
+  "homepage": "https://www.redscope.pl/",
+  "keywords": [
+    "x"
+  ],
+  "author": "Sett Sarverott",
+  "license": "MIT",
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.14",
+    "@go-task/cli": "^3.50.0",
+    "@jest/globals": "^30.3.0",
+    "@types/node": "^24.12.2",
+    "@vitejs/plugin-vue": "^6.0.6",
+    "@vue/tsconfig": "^0.9.1",
+    "dockerode": "^5.0.0",
+    "husky": "^9.1.7",
+    "jest": "^30.3.0",
+    "ollama": "^0.6.3",
+    "snyk": "^1.1304.1",
+    "tsc": "^2.0.4",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.10",
+    "vue-tsc": "^3.2.7",
+    "webpack": "^5.106.2"
+  },
+  "optionalDependencies": {
+    "netlify": "^26.0.0",
+    "web-ext": "^10.1.0",
+    "web-ext-plugin": "^2.13.0",
+    "web-ext-translator": "^4.3.0"
+  },
+  "dependencies": {
+    "animejs": "^4.4.1",
+    "browserfs": "^1.4.3",
+    "bulma": "^1.0.4",
+    "octokit": "^5.0.5",
+    "treejs": "^0.6.2",
+    "vue": "^3.5.33"
+  }
+}
